@@ -51,7 +51,7 @@ def stem(word):
             return word[:-len(suffix)]
     return word
 
-def lemmatization(word):
+def lemmatize(word):
     return LEMMA_DICT.get(word.lower(), word)
 
 def pos_tag(tokens):

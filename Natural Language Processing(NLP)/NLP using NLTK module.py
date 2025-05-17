@@ -17,8 +17,6 @@ Dependencies:
     pip install nltk contractions
 """
 
-#!/usr/bin/env python3
-
 import re
 import unicodedata
 import contractions
