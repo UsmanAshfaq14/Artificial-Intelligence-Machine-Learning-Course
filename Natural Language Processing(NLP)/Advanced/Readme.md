@@ -1,6 +1,3 @@
-Great! I’ll begin preparing a beginner-friendly, markdown-formatted README for your students at NAVTTC. It will cover the listed NLP and ML topics with simple explanations, diagrams where possible, and basic annotated code snippets. Topics that are closely related will be grouped together in one file, and others will be in separate files. I’ll notify you as soon as it’s ready for review.
-
-
 # Words as Features (Bag of Words Model)
 
 Imagine you have a bunch of text documents (like sentences or paragraphs) and you want to represent them with numbers so a computer can understand them. One simple way to do this is using the **Bag of Words (BoW)** model. In a bag-of-words representation, we **forget grammar and word order** and just focus on which words appear and how often. It's like taking all the words in a document, putting them into a bag, and then counting each word:
